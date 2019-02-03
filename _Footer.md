@@ -1,3 +1,1 @@
-
-***
-Made with <3 by Violet Lingenfelter
+Documented with ❤ by Violet Lingenfelter
